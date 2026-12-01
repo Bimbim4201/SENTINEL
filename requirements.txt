@@ -1,5 +1,5 @@
 # Aplikasi
-streamlit>=1.30
+streamlit
 # Model (samakan versinya dengan deploy/requirements_inference.txt dari hasil training)
 numpy
 pandas
