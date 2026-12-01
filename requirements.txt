@@ -1,6 +1,9 @@
-streamlit
+# Aplikasi
+streamlit>=1.30
+# Model (samakan versinya dengan deploy/requirements_inference.txt dari hasil training)
 numpy
 pandas
 scikit-learn
 joblib
+xgboost
 lightgbm
